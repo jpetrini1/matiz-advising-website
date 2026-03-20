@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Matiz Advising</title>
+  <meta name="description" content="Get in touch with Matiz Advising to discuss fractional operations leadership, grants advisory, or any of our services." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- =====================================================
+       NAVIGATION
+  ====================================================== -->
+  <nav class="nav" aria-label="Main navigation">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo" aria-label="Matiz Advising home">
+        <span class="nav__logo-name">Matiz Advising</span>
+        <span class="nav__logo-tagline">LLC</span>
+      </a>
+      <ul class="nav__links" role="list">
+        <li><a href="index.html"    class="nav__link">Home</a></li>
+        <li><a href="about.html"    class="nav__link">About</a></li>
+        <li><a href="services.html" class="nav__link">Services</a></li>
+        <li><a href="contact.html"  class="nav__link nav__cta btn btn-primary">Work With Me</a></li>
+      </ul>
+      <button class="nav__hamburger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+  <div class="nav__drawer" role="dialog" aria-label="Mobile navigation">
+    <a href="index.html"    class="nav__link">Home</a>
+    <a href="about.html"    class="nav__link">About</a>
+    <a href="services.html" class="nav__link">Services</a>
+    <a href="contact.html"  class="nav__link">Work With Me</a>
+  </div>
+
+  <!-- =====================================================
+       PAGE HERO
+  ====================================================== -->
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow" style="color:var(--gold-light)">Contact</span>
+      <h1>Let's have a real conversation.</h1>
+      <p>Tell me about your organization and what you're navigating. I'll respond personally within a few business days.</p>
+    </div>
+  </section>
+
+  <!-- =====================================================
+       CONTACT SECTION
+  ====================================================== -->
+  <section class="section section--alt">
+    <div class="container">
+      <div class="contact-layout">
+
+        <!-- Left: info -->
+        <aside class="contact-info">
+          <span class="eyebrow">Before You Reach Out</span>
+          <h2 style="font-size:1.6rem">What to expect</h2>
+          <span class="rule"></span>
+          <p class="text-muted" style="font-size:.9rem">
+            I work with a small number of clients at a time, which means I can be genuinely present for each one. I read every message myself and respond personally.
+          </p>
+
+          <div class="contact-info__item">
+            <h4>Response time</h4>
+            <p>I typically respond within 2–3 business days. For time-sensitive inquiries, please note that in your message.</p>
+          </div>
+
+          <div class="contact-info__item">
+            <h4>What happens next</h4>
+            <p>If there's potential for a fit, I'll reach out to schedule a brief introductory call — no pitch, just a conversation.</p>
+          </div>
+
+          <div class="contact-info__item">
+            <h4>Who I work with</h4>
+            <p>U.S.-based and global nonprofits, foundations, social enterprises, and other mission-driven organizations at any stage.</p>
+          </div>
+
+          <div class="contact-info__item">
+            <h4>Location</h4>
+            <p>Based in the United States. Available for remote and hybrid engagements. Limited travel available for select projects.</p>
+          </div>
+        </aside>
+
+        <!-- Right: form -->
+        <div>
+          <div class="form-card">
+            <span class="eyebrow">Send a Message</span>
+            <h3 style="margin-bottom:1.5rem">Tell me about your organization</h3>
+
+            <form id="contact-form" novalidate>
+
+              <div class="form-row">
+                <div class="field">
+                  <label for="name">Your Name <span aria-hidden="true" style="color:var(--gold)">*</span></label>
+                  <input type="text" id="name" name="name" autocomplete="name" placeholder="Jane Smith" required />
+                </div>
+                <div class="field">
+                  <label for="email">Email Address <span aria-hidden="true" style="color:var(--gold)">*</span></label>
+                  <input type="email" id="email" name="email" autocomplete="email" placeholder="jane@yourorg.org" required />
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="organization">Organization</label>
+                <input type="text" id="organization" name="organization" autocomplete="organization" placeholder="Your organization's name" />
+              </div>
+
+              <div class="field">
+                <label for="interest">Area of Interest</label>
+                <select id="interest" name="interest">
+                  <option value="" disabled selected>Select one (optional)</option>
+                  <option value="fractional-ops">Fractional / Interim Ops Leadership</option>
+                  <option value="grants-ops">Grants Operations</option>
+                  <option value="governance">Governance &amp; Compliance</option>
+                  <option value="risk">Risk Controls</option>
+                  <option value="team-systems">Team &amp; Systems Operations</option>
+                  <option value="ai-adoption">Thoughtful AI Adoption</option>
+                  <option value="not-sure">Not sure yet — let's talk</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="message">Message <span aria-hidden="true" style="color:var(--gold)">*</span></label>
+                <textarea id="message" name="message" placeholder="Tell me about your organization, what you're navigating, and what kind of support you're looking for." required></textarea>
+              </div>
+
+              <div class="form-submit">
+                <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center">
+                  Send Message
+                </button>
+              </div>
+
+              <p class="form-note">
+                Fields marked <span style="color:var(--gold)">*</span> are required. Your information will never be shared with third parties.
+              </p>
+
+            </form>
+
+            <!-- Success state (shown by JS after submit) -->
+            <div id="form-success" class="form-success" role="alert" aria-live="polite">
+              <strong>Message received — thank you.</strong><br />
+              I'll be in touch within 2–3 business days. I look forward to learning more about your work.
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================
+       FOOTER
+  ====================================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div>
+          <div class="footer__brand-name">Matiz Advising</div>
+          <div class="footer__brand-sub">LLC · Operations &amp; Nonprofit Advisory</div>
+        </div>
+        <nav class="footer__nav" aria-label="Footer navigation">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="services.html">Services</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+      <p class="footer__copy">&copy; 2025 Matiz Advising, LLC. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
